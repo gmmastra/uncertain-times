@@ -1,1 +1,97 @@
+.flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
 
+    @media (max-width: 1000px) {
+        flex-direction: column !important;
+    }
+}
+
+.flex-75,
+.flex-33 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 2px solid gray;
+    padding: 10px 15px 30px 15px;
+
+    @media (max-width: 1000px) {
+        margin-right: 0;
+        padding-right: 0;
+        border-right: none;
+    }
+}
+
+.flex-75 {
+    flex: 0 0 70%;
+    padding: 0;
+}
+
+.flex-33 {
+    flex: 0 0 31.2%;
+
+    @media (max-width: 1000px) {
+        border-bottom: 2px solid gray;
+    }
+}
+
+.inline-img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.article {
+    width: 100%;
+    padding: 2rem;
+    font-family: sans-serif;
+    line-height: '1.6';
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.article-text {
+    font-family: "Goudy Medieval Alternate";
+    color: var(--text-h);
+    font-size: 17px;
+    line-height: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    text-align-last: justify;
+}
+
+.article-banner {
+    padding: 30px 0 20px;
+    margin: 20px;
+    background-color: black;
+    width: 100%;
+}
+
+.article h1 {
+    margin: 10px;
+}
+
+.article-banner h2 {
+    color: white;
+    line-height: 1rem;
+}
+
+.article-entry {
+    padding: 15px;
+    margin-bottom: 20px;
+    background-image: linear-gradient(gray, gray);
+    background-size: 95% 1px;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.no-border {
+    background-image: none !important;
+}
